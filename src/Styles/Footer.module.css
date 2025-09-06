@@ -1,0 +1,20 @@
+.icon{
+  width: 30px;
+  height: 30px;
+}
+.App{
+  width: 100%;
+  padding: 20px 50px;
+  margin: 0 auto;
+  text-align: center;
+  /* background-color: #b3b2b9 ; */
+  background-color: #b3b2b9 ;
+  /* background-color: #634c9f ; */
+}
+.AppIcon{
+  width: 70%;
+  margin: 10px auto;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}

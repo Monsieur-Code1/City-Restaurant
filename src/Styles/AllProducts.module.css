@@ -1,0 +1,161 @@
+.AppContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.App {
+  width: 250px;
+  text-decoration: none;
+  padding: 5px;
+  margin: 10px;
+  border: 3px solid #eee;
+  text-align: center;
+
+  color: black;
+  border: 2px solid #eee;
+  border-radius: 10px;
+  -webkit-border-radius: 10px;
+  -moz-border-radius: 10px;
+  -ms-border-radius: 10px;
+  -o-border-radius: 10px;
+}
+img {
+  width: 100%;
+  height: 150px;
+  border-radius: 10px;
+  -webkit-border-radius: 10px;
+  -moz-border-radius: 10px;
+  -ms-border-radius: 10px;
+  -o-border-radius: 10px;
+}
+.priceBefore {
+  text-decoration: line-through;
+  color: red;
+  font-size: 15px;
+}
+.priceAfter {
+  color: green;
+  font-weight: bold;
+  font-size: 25px;
+}
+.AppCartAndNumberAdd {
+  display: flex;
+  justify-content: space-around;
+}
+.cart {
+  width: 40px;
+  height: 40px;
+  margin: 10px 10px;
+}
+.cart:hover {
+  cursor: pointer;
+}
+.btnDelete {
+  margin-top: 10px;
+  text-align: center;
+  height: 35px;
+  color: white;
+  background-color: red;
+}
+
+@media (max-width: 350px) {
+  .App {
+    width: 120px;
+    margin: 5px;
+
+    border-radius: 10px;
+    -webkit-border-radius: 10px;
+    -moz-border-radius: 10px;
+    -ms-border-radius: 10px;
+    -o-border-radius: 10px;
+  }
+  .btnDelete {
+    margin-top: 10px;
+    text-align: center;
+    height: 20px !important;
+    color: white;
+    background-color: red;
+  }
+}
+/* X-Small devices (portrait phones, less than 576px)*/
+@media (max-width: 575.98px) {
+  .AppContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    margin: 10px auto;
+    text-align: center;
+  }
+  .App {
+    width: 130px;
+    margin: 20px;
+
+    border-radius: 10px;
+    -webkit-border-radius: 10px;
+    -moz-border-radius: 10px;
+    -ms-border-radius: 10px;
+    -o-border-radius: 10px;
+  }
+  img {
+    width: 100%;
+    height: 130px;
+    border-radius: 10px;
+    -webkit-border-radius: 10px;
+    -moz-border-radius: 10px;
+    -ms-border-radius: 10px;
+    -o-border-radius: 10px;
+  }
+  .priceBefore {
+    text-decoration: line-through;
+    color: red;
+    font-size: 12px;
+  }
+  .priceAfter {
+    color: green;
+    font-weight: bold;
+    font-size: 15px;
+  }
+
+  .cart {
+    width: 20px;
+    height: 20px;
+    margin: 10px 10px;
+  }
+  .cart:hover {
+    cursor: pointer;
+  }
+  .btnDelete {
+  height: 20px;
+  width: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: red;
+  color: rgb(255, 255, 255);
+  border: none;
+  border-radius: 10%;
+  cursor: pointer;
+  -webkit-border-radius: 10%;
+  -moz-border-radius: 10%;
+  -ms-border-radius: 10%;
+  -o-border-radius: 10%;
+}
+}
+
+/* Small devices (landscape phones, less than 768px)*/
+@media (max-width: 767.98px) {
+}
+
+/* Medium devices (tablets, less than 992px)*/
+@media (max-width: 991.98px) {
+}
+
+/* Large devices (desktops, less than 1200px)*/
+@media (max-width: 1199.98px) {
+}
+
+/* X-Large devices (large desktops, less than 1400px)*/
+@media (max-width: 1399.98px) {
+}

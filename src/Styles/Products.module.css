@@ -1,0 +1,129 @@
+li,
+ul {
+  list-style: none;
+}
+.button {
+  color: black;
+  padding: 5px 5px;
+  /* color: white; */
+  border-radius: 7px;
+  -webkit-border-radius: 7px;
+  -moz-border-radius: 7px;
+  -ms-border-radius: 7px;
+  -o-border-radius: 7px;
+  text-decoration: none;
+  margin: 5px 5px 10px 5px;
+  border: 2px solid black;
+  width: 130px;
+}
+
+.AppButtons {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.buttons {
+  text-align: center !important;
+  width: 30% !important;
+  margin: 10px auto !important;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  width: 30%;
+  margin: 10px auto;
+  /* background-color: #54cae2; */
+}
+.buttonActive {
+  color: black;
+  padding: 5px 5px;
+  /* color: white; */
+  border-radius: 7px;
+  -webkit-border-radius: 7px;
+  -moz-border-radius: 7px;
+  -ms-border-radius: 7px;
+  -o-border-radius: 7px;
+  text-decoration: none;
+  margin: 5px 5px 10px 5px;
+  border: 2px solid black;
+  width: 130px;
+  background-color: rgb(19, 77, 90) !important;
+  color: white;
+  
+  /* outline: 2px solid red; */
+}
+.App {
+  /* background-color: #085746 !important; */
+  width: 100% !important;
+}
+.products {
+  width: 90%;
+  margin: 10px auto !important;
+}
+
+/* X-Small devices (portrait phones, less than 576px)*/
+@media (max-width: 575.98px) {
+  .AppButtons {
+  width: 90% !important;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+  .buttons {
+    text-align: center !important;
+    width: 100% !important;
+    margin: 10px auto !important;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 25%;
+    margin: 10px auto;
+    /* background-color: #54cae2; */
+  }
+  .button {
+  margin: 5px 5px 10px 5px;
+  border: 2px solid black;
+  width: 60px;
+  font-size: 12px;
+  padding: 5px;
+}
+}
+
+
+/* Small devices (landscape phones, less than 768px)*/
+@media (max-width: 767.98px) {
+.buttons {
+    text-align: center !important;
+    width: 70% !important;
+    margin: 10px auto !important;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 30%;
+    margin: 10px auto;
+    /* background-color: #54cae2; */
+  }
+}
+
+/* Medium devices (tablets, less than 992px)*/
+@media (max-width: 991.98px) {
+  .buttons {
+    text-align: center !important;
+    width: 70% !important;
+    margin: 10px auto !important;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 30%;
+    margin: 10px auto;
+    /* background-color: #54cae2; */
+  }
+}
+
+/* Large devices (desktops, less than 1200px)*/
+@media (max-width: 1199.98px) {
+}
+
+/* X-Large devices (large desktops, less than 1400px)*/
+@media (max-width: 1399.98px) {
+}
